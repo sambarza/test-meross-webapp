@@ -1,0 +1,48 @@
+
+
+Command Description: login
+
+Request: 
+{"header":{"from":"/app/3563272-4j1HIG6E0F9o_31b5481e60626b4a8d4/subscribe","messageId":"988b0e55c59b510df55f004ed10b02e7","method":"GET","namespace":"Appliance.System.All","payloadVersion":1,"sign":"0c0c5fcd93efd23015889296aacbc0a8","timestamp":1771089051,"triggerSrc":"Android","uuid":"2308081408699051080748e1e9d5893e"},"payload":{}}
+Response: 
+{"all": {"system": {"hardware": {"type": "mss315", "subType": "eu", "version": "9.0.0", "chipType": "rtl8720cm", "uuid": "2308081408699051080748e1e9d5893e", "macAddress": "48:e1:e9:d5:89:3e"}, "firmware": {"version": "9.5.52", "compileTime": "2025/06/03-14:26:55", "encrypt": 1, "wifiMac": "e0:40:07:ee:d7:40", "innerIp": "192.168.1.121", "server": "mqtt-eu-4.meross.com", "port": 443, "userId": 3563272}, "time": {"timestamp": 1771089056, "timezone": "Europe/Rome", "timeRule": [[1698541200, 3600, 0], [1711846800, 7200, 1], [1729990800, 3600, 0], [1743296400, 7200, 1], [1761440400, 3600, 0], [1774746000, 7200, 1], [1792890000, 3600, 0], [1806195600, 7200, 1], [1824944400, 3600, 0], [1837645200, 7200, 1], [1856394000, 3600, 0], [1869094800, 7200, 1], [1887843600, 3600, 0], [1901149200, 7200, 1], [1919293200, 3600, 0], [1932598800, 7200, 1], [1950742800, 3600, 0], [1964048400, 7200, 1], [1982797200, 3600, 0], [1995498000, 7200, 1]]}, "online": {"status": 1, "bindId": "eMQKLGfOgzbQdMqg", "who": 1}}, "digest": {"togglex": [{"channel": 0, "onoff": 1, "lmTime": 1771067730}]}}}
+
+Command Description: luci
+
+Request: 
+{"header":{"from":"/app/3563272-4j1HIG6E0F9o_31b5481e60626b4a8d4/subscribe","messageId":"1ec779c5bc27087f0ec85fff8b62a596","method":"GET","namespace":"Appliance.Control.Electricity","payloadVersion":1,"sign":"6441573c4d98c7e98af666a503190459","timestamp":1771089057,"triggerSrc":"Android","uuid":"2308081408699051080748e1e9d5893e"},"payload":{"electricity":{"channel":0}}}
+Response: 
+{"electricity": {"channel": 0, "current": 0, "voltage": 2312, "power": 0, "config": {"voltageRatio": 188, "electricityRatio": 96, "maxElectricityCurrent": 17000}}}
+
+Command Description: bo
+
+Request: 
+{"header":{"from":"/app/3563272-4j1HIG6E0F9o_31b5481e60626b4a8d4/subscribe","messageId":"128eef125c43ea653d501f5e4607f689","method":"GET","namespace":"Appliance.Control.ConsumptionH","payloadVersion":1,"sign":"efc5dad227c2b920d847d43058d6fd03","timestamp":1771089057,"triggerSrc":"Android","uuid":"2308081408699051080748e1e9d5893e"},"payload":{"consumptionH":[{"channel":0}]}}
+Response: 
+{"consumptionH": [{"data": [{"timestamp": 1771027148, "value": 0}, {"timestamp": 1771030749, "value": 1}, {"timestamp": 1771034341, "value": 0}, {"timestamp": 1771037943, "value": 0}, {"timestamp": 1771041585, "value": 0}, {"timestamp": 1771045146, "value": 1}, {"timestamp": 1771048748, "value": 0}, {"timestamp": 1771052340, "value": 0}, {"timestamp": 1771055941, "value": 0}, {"timestamp": 1771059543, "value": 0}, {"timestamp": 1771063144, "value": 1}, {"timestamp": 1771066744, "value": 0}, {"timestamp": 1771070346, "value": 119}, {"timestamp": 1771073946, "value": 113}, {"timestamp": 1771077586, "value": 118}, {"timestamp": 1771081144, "value": 85}, {"timestamp": 1771084743, "value": 83}, {"timestamp": 1771088343, "value": 50}, {"timestamp": 1771088733, "value": 36}, {"timestamp": 1771009149, "value": 47}, {"timestamp": 1771012741, "value": 92}, {"timestamp": 1771016342, "value": 0}, {"timestamp": 1771019944, "value": 0}, {"timestamp": 1771023546, "value": 0}], "channel": 0, "total": 137}]}
+
+Command Description: menu
+
+Request: 
+{"header":{"from":"/app/3563272-4j1HIG6E0F9o_31b5481e60626b4a8d4/subscribe","messageId":"fb8002a74326976e0aa35a6d8426a3e2","method":"GET","namespace":"Appliance.System.DNDMode","payloadVersion":1,"sign":"17e9c082fd2e9cf784624f6a0a700458","timestamp":1771089084,"triggerSrc":"Android","uuid":"2308081408699051080748e1e9d5893e"},"payload":{}}
+Response: 
+{"DNDMode": {"mode": 1}}
+
+Command Description: menu
+
+Request: 
+{"header":{"from":"/app/3563272-4j1HIG6E0F9o_31b5481e60626b4a8d4/subscribe","messageId":"34ca10dcc4844f1d2201f6bc561caed2","method":"GET","namespace":"Appliance.System.Runtime","payloadVersion":1,"sign":"c164820c4f6c780ff6748357a846cc58","timestamp":1771089084,"triggerSrc":"Android","uuid":"2308081408699051080748e1e9d5893e"},"payload":{}}
+Response: 
+{"runtime": {"signal": 96, "ssid": "casahome_old"}}
+
+Command Description: led on
+
+Request: 
+{"header":{"from":"/app/3563272-4j1HIG6E0F9o_31b5481e60626b4a8d4/subscribe","messageId":"46825d7430e213a3bc74cf7c6779322a","method":"SET","namespace":"Appliance.System.DNDMode","payloadVersion":1,"sign":"b1bf047d8a88465c2dcb29165c3b7512","timestamp":1771089094,"triggerSrc":"Android","uuid":"2308081408699051080748e1e9d5893e"},"payload":{"DNDMode":{"mode":0}}}
+Response: 
+{}
+
+Command Description: led off
+
+Request: 
+{"header":{"from":"/app/3563272-4j1HIG6E0F9o_31b5481e60626b4a8d4/subscribe","messageId":"baca5ba37e541446c5d891869d5b1587","method":"SET","namespace":"Appliance.System.DNDMode","payloadVersion":1,"sign":"78a4f3b4b8b62e066db54cddb203fcec","timestamp":1771089100,"triggerSrc":"Android","uuid":"2308081408699051080748e1e9d5893e"},"payload":{"DNDMode":{"mode":1}}}
